@@ -1,0 +1,63 @@
+{
+  "n_days": 2496,
+  "date_start": "2020-01-01",
+  "date_end": "2026-10-31",
+  "n_grid_points": 144,
+  "n_daily_fields": 21,
+  "duplicate_hourly_timestamps": 0,
+  "hourly_gaps": 0,
+  "missing_values_hourly": {
+    "u10": 0,
+    "v10": 0,
+    "t2m": 0,
+    "d2m": 0,
+    "u100": 0,
+    "v100": 0,
+    "tprate": 0,
+    "ssrd": 0,
+    "strd": 0,
+    "tcc": 0,
+    "z750": 0,
+    "r750": 0,
+    "u750": 0,
+    "v750": 0
+  },
+  "rh_values_clipped_to_0_100": 2350,
+  "negative_tprate_values_clipped": 0,
+  "Tmax_below_Tmin": 0,
+  "humidity_out_of_range": 0,
+  "negative_daily_precip": 0,
+  "rainy_days": 1802,
+  "rain_prevalence": 0.7219551282051282,
+  "split_counts": {
+    "train": 1827,
+    "validation": 365,
+    "test": 304
+  },
+  "target_stats": {
+    "Tmax": {
+      "mean": 26.675024032592773,
+      "std": 5.285584449768066,
+      "min": 7.350006103515625,
+      "max": 36.369354248046875
+    },
+    "Tmin": {
+      "mean": 21.22552490234375,
+      "std": 5.777399063110352,
+      "min": 3.394439697265625,
+      "max": 29.606597900390625
+    },
+    "Humidity": {
+      "mean": 77.76239013671875,
+      "std": 10.750051498413086,
+      "min": 29.505752563476562,
+      "max": 97.3045425415039
+    },
+    "Rain": {
+      "mean": 0.7219551282051282,
+      "std": 0.4481254024739375,
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}
