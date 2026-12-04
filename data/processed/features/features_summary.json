@@ -1,0 +1,38 @@
+{
+  "3": {
+    "n_samples": 2493,
+    "n_features": 326,
+    "split_counts": {
+      "train": 1824,
+      "validation": 365,
+      "test": 304
+    }
+  },
+  "7": {
+    "n_samples": 2489,
+    "n_features": 746,
+    "split_counts": {
+      "train": 1820,
+      "validation": 365,
+      "test": 304
+    }
+  },
+  "14": {
+    "n_samples": 2482,
+    "n_features": 1481,
+    "split_counts": {
+      "train": 1813,
+      "validation": 365,
+      "test": 304
+    }
+  },
+  "30": {
+    "n_samples": 2466,
+    "n_features": 3161,
+    "split_counts": {
+      "train": 1797,
+      "validation": 365,
+      "test": 304
+    }
+  }
+}
